@@ -1,4 +1,4 @@
-# Gelato: Attribute-Enhanced Similarity Ranking for Sparse Link Prediction
+# [Gelato: Attribute-Enhanced Similarity Ranking for Sparse Link Prediction](https://joaopedromattos.github.io/blogposts/gelato-a-novel-approach-to-sparse-link-prediction-kdd-2025/)
 
 This repository contains the official implementation of our KDD 2025 paper:
 
