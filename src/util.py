@@ -125,7 +125,7 @@ def compute_batches(rows, batch_size, shuffle=True):
         return torch.split(rows, batch_size)
     
     
- def graph_splits(graph_partitions, train_graph, val_graph, test_graph, full_training=True, save_dir=None, ogbl=False):
+def graph_splits(graph_partitions, train_graph, val_graph, test_graph, full_training=True, save_dir=None, ogbl=False):
     '''
     Given the train, validation and test graphs, along with the graph partitions, this function
     organizes our training data in different splits, one per graph partition and removes possible leaks between
